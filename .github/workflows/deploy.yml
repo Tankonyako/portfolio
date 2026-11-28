@@ -49,4 +49,5 @@ jobs:
                   TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
                   TELEGRAM_USER_IDS: ${{ secrets.TELEGRAM_USER_IDS }}
                   TURNSTILE_SECRET_KEY: ${{ secrets.TURNSTILE_SECRET_KEY }}
+                  PORT: ${{ vars.PORT }}
               run: bash deploy/deploy.sh

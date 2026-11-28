@@ -47,8 +47,8 @@ run "mkdir -p '$target'"
 
 step="configure"
 connect "cat > '$target/compose.yaml'" < compose.yaml
-printf 'TELEGRAM_BOT_TOKEN=%s\nTELEGRAM_USER_IDS=%s\nTURNSTILE_SECRET_KEY=%s\n' \
-    "${TELEGRAM_BOT_TOKEN:-}" "${TELEGRAM_USER_IDS:-}" "${TURNSTILE_SECRET_KEY:-}" \
+printf 'TELEGRAM_BOT_TOKEN=%s\nTELEGRAM_USER_IDS=%s\nTURNSTILE_SECRET_KEY=%s\nPORT=%s\n' \
+    "${TELEGRAM_BOT_TOKEN:-}" "${TELEGRAM_USER_IDS:-}" "${TURNSTILE_SECRET_KEY:-}" "${PORT:-3000}" \
     | connect "umask 077 && cat > '$target/.env'"
 
 step="upload"
