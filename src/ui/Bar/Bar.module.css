@@ -1,0 +1,22 @@
+.bar
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-md) var(--space-lg);
+    align-items: center;
+    justify-content: space-between;
+}
+
+.bar[data-edge='bottom']
+{
+    padding: 12px 0 20px;
+    border-bottom: 1px dashed var(--c-dash);
+}
+
+.bar[data-edge='top']
+{
+    margin-top: 72px;
+    padding-top: 24px;
+    border-top: 1px dashed var(--c-dash);
+    font-size: 14px;
+}

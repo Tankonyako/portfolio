@@ -1,0 +1,13 @@
+.home
+{
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+}
+
+.logo
+{
+    display: block;
+    width: auto;
+    height: clamp(30px, 3.4vw, 40px);
+}

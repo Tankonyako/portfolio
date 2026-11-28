@@ -1,0 +1,18 @@
+services:
+    web:
+        image: bohdanchik-web:latest
+        build:
+            context: .
+            args:
+                NEXT_PUBLIC_TURNSTILE_SITE_KEY: ${NEXT_PUBLIC_TURNSTILE_SITE_KEY:-}
+        env_file:
+            - path: .env
+              required: false
+        ports:
+            - "127.0.0.1:${PORT:-3000}:3000"
+        read_only: true
+        tmpfs:
+            - /tmp
+            - /app/.next/cache:uid=1000,gid=1000
+        mem_limit: 256m
+        restart: unless-stopped

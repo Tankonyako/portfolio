@@ -1,0 +1,18 @@
+.meter
+{
+    display: flex;
+    flex-shrink: 0;
+    gap: 3px;
+}
+
+.dot
+{
+    width: 8px;
+    height: 8px;
+    background: rgb(140 255 158 / 18%);
+}
+
+.dot[data-on='true']
+{
+    background: var(--c-green);
+}

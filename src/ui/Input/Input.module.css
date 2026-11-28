@@ -1,0 +1,43 @@
+.input
+{
+    width: 100%;
+    min-height: 48px;
+    padding: 14px var(--space-md);
+    border: 1px solid var(--c-line);
+    outline: 0;
+    background: rgb(140 255 158 / 4%);
+    color: var(--c-white);
+    font: inherit;
+    caret-color: var(--c-green);
+    transition:
+        border-color 0.2s,
+        box-shadow 0.2s;
+}
+
+.input:focus
+{
+    border-color: var(--c-green);
+    box-shadow:
+        0 0 0 1px var(--c-green),
+        0 0 28px rgb(140 255 158 / 25%);
+}
+
+.input::placeholder
+{
+    color: var(--c-placeholder);
+}
+
+.area
+{
+    min-height: 160px;
+    resize: vertical;
+}
+
+.trap
+{
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}

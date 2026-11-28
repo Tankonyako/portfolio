@@ -1,0 +1,37 @@
+{
+    "name": "bohdanchik.com",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "packageManager": "pnpm@11.9.0",
+    "engines": {
+        "node": ">=22"
+    },
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "eslint .",
+        "typecheck": "tsc --noEmit",
+        "test": "vitest run",
+        "check": "pnpm lint && pnpm typecheck && pnpm test",
+        "lint:fix": "eslint . --fix"
+    },
+    "dependencies": {
+        "next": "16.4.6",
+        "react": "19.3.1",
+        "react-dom": "19.3.1",
+        "server-only": "^0.0.1"
+    },
+    "devDependencies": {
+        "@stylistic/eslint-plugin": "^6.0.1",
+        "@svgr/webpack": "^8.1.0",
+        "@types/node": "^22",
+        "@types/react": "^19.3.3",
+        "@types/react-dom": "^19",
+        "eslint": "^9.39.5",
+        "eslint-config-next": "16.4.6",
+        "typescript": "^5.9.3",
+        "vitest": "^5.1.2"
+    }
+}

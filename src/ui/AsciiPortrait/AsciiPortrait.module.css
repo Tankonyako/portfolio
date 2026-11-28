@@ -1,0 +1,58 @@
+.frame
+{
+    display: flex;
+    justify-content: center;
+    padding-top: 48px;
+    overflow: hidden;
+}
+
+.art
+{
+    width: calc(90 * 0.6em);
+    font-size: clamp(5px, 1.02vw, 14px);
+    line-height: 1;
+    color: var(--c-green);
+    text-shadow: 0 0 8px rgb(140 255 158 / 55%);
+    mask-image: linear-gradient(
+        to bottom,
+        #000 45%,
+        rgb(0 0 0 / 60%) 70%,
+        transparent 100%
+    );
+    cursor: crosshair;
+    user-select: none;
+    touch-action: pan-y;
+}
+
+.row
+{
+    height: 1em;
+    white-space: pre;
+    transform: translateX(var(--shift, 0ch));
+}
+
+.row[data-tone='pink']
+{
+    color: var(--c-pink);
+}
+
+.row[data-tone='cyan']
+{
+    color: var(--c-cyan);
+}
+
+.hot
+{
+    color: var(--c-white);
+    text-shadow:
+        0 0 10px var(--c-pink),
+        0 0 2px var(--c-white);
+}
+
+@media (max-width: 640px)
+{
+    .art
+    {
+        font-size: min(9.5px, calc((100vw - 32px) / 40));
+    }
+}

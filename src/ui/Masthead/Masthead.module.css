@@ -1,0 +1,28 @@
+.masthead
+{
+    position: relative;
+}
+
+.titles
+{
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    align-items: center;
+    justify-content: center;
+    margin-top: -110px;
+    padding-bottom: var(--space-md);
+    text-align: center;
+}
+
+@media (max-width: 640px)
+{
+    .titles
+    {
+        gap: 20px;
+        margin-top: 12px;
+        padding-bottom: 8px;
+    }
+}

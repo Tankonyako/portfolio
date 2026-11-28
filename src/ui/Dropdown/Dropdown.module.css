@@ -1,0 +1,77 @@
+.dropdown
+{
+    position: relative;
+    flex-shrink: 0;
+}
+
+.trigger
+{
+    composes: button from '../Button/Button.module.css';
+    min-height: 52px;
+    padding: 0 var(--space-md);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.trigger[aria-expanded='true']
+{
+    background: var(--c-green);
+    color: var(--c-bg);
+}
+
+.menu
+{
+    position: absolute;
+    top: calc(100% + var(--space-2xs));
+    right: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3xs);
+    min-width: 100%;
+    margin: 0;
+    padding: var(--space-2xs);
+    border: 1px solid var(--c-green);
+    background: var(--c-bg);
+    box-shadow: 0 0 30px rgb(140 255 158 / 15%);
+    list-style: none;
+}
+
+.menu[hidden]
+{
+    display: none;
+}
+
+.option
+{
+    width: 100%;
+    padding: 10px 14px;
+    border: 0;
+    background: transparent;
+    color: var(--c-green);
+    font: inherit;
+    font-size: 14px;
+    text-align: left;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.option:hover
+{
+    background: rgb(140 255 158 / 12%);
+}
+
+.option[aria-pressed='true']
+{
+    background: var(--c-green);
+    color: var(--c-bg);
+    font-weight: 700;
+}
+
+@media (max-width: 640px)
+{
+    .label
+    {
+        display: none;
+    }
+}

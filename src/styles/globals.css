@@ -1,0 +1,106 @@
+:root
+{
+    --c-bg: #030603;
+    --c-green: #8cff9e;
+    --c-mint: #dfffe4;
+    --c-soft: #b8ffc3;
+    --c-muted: #8fd99b;
+    --c-dim: #6fcb7e;
+    --c-placeholder: #5e9e69;
+    --c-pink: #ff3d7f;
+    --c-cyan: #3de1ff;
+    --c-error: #ff6b8b;
+    --c-white: #ffffff;
+    --c-line: rgb(140 255 158 / 45%);
+    --c-dash: rgb(140 255 158 / 40%);
+    --c-glow: rgb(140 255 158 / 55%);
+    --c-surface: rgb(3 6 3 / 90%);
+
+    --space-3xs: 2px;
+    --space-2xs: 6px;
+    --space-xs: 8px;
+    --space-sm: 12px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+
+    color-scheme: dark;
+}
+
+*,
+*::before,
+*::after
+{
+    box-sizing: border-box;
+}
+
+html
+{
+    background: var(--c-bg);
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
+body
+{
+    margin: 0;
+    background: var(--c-bg);
+    color: var(--c-green);
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+a
+{
+    color: var(--c-green);
+}
+
+a:hover
+{
+    color: var(--c-white);
+}
+
+::selection
+{
+    background: var(--c-green);
+    color: var(--c-bg);
+}
+
+:focus-visible
+{
+    outline: 2px solid var(--c-cyan);
+    outline-offset: 3px;
+}
+
+.sr-only
+{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media (prefers-reduced-motion: reduce)
+{
+    html
+    {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after
+    {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

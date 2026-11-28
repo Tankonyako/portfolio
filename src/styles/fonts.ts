@@ -1,0 +1,8 @@
+import { JetBrains_Mono } from 'next/font/google';
+
+export const mono = JetBrains_Mono({
+    subsets: ['latin', 'cyrillic'],
+    weight: ['400', '500', '700', '800'],
+    display: 'swap',
+    variable: '--font-mono',
+});

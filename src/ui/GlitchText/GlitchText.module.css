@@ -1,0 +1,93 @@
+.text
+{
+    margin: 0;
+    white-space: nowrap;
+    cursor: default;
+}
+
+.text[data-variant='display']
+{
+    font-size: clamp(48px, 13vw, 210px);
+    font-weight: 800;
+    line-height: 1;
+}
+
+.text[data-variant='tagline']
+{
+    font-size: clamp(14px, 2.2vw, 30px);
+    font-weight: 700;
+    color: var(--c-soft);
+}
+
+.text[data-variant='section']
+{
+    font-size: clamp(34px, 4.6vw, 64px);
+    font-weight: 800;
+}
+
+.text[data-variant='card']
+{
+    padding: 0 var(--space-xs);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+@media (max-width: 640px)
+{
+    .text[data-variant='display']
+    {
+        font-size: min(64px, 14.8vw);
+    }
+
+    .text[data-variant='tagline']
+    {
+        font-size: min(16px, 3.9vw);
+    }
+}
+
+.word
+{
+    position: relative;
+    display: inline-block;
+    white-space: nowrap;
+    transform: skewX(var(--skew, 0deg)) translateX(var(--shift, 0px));
+}
+
+.glyph
+{
+    display: inline-block;
+    width: 0.6em;
+    text-align: center;
+    color: var(--c-mint);
+    text-shadow: 0 0 24px rgb(140 255 158 / 55%);
+    transform: translate(var(--x, 0px), var(--y, 0px));
+}
+
+.glyph[data-phase='hidden']
+{
+    opacity: 0;
+    color: var(--c-green);
+    text-shadow: none;
+}
+
+.glyph[data-phase='falling']
+{
+    opacity: 0.9;
+    color: var(--c-green);
+    text-shadow: 0 0 16px var(--c-green);
+}
+
+.glyph[data-phase='flash']
+{
+    text-shadow:
+        0 0 40px var(--c-white),
+        0 0 14px var(--c-green);
+}
+
+.glyph[data-phase='hit']
+{
+    color: var(--hit);
+    text-shadow:
+        -6px 0 var(--c-pink),
+        6px 0 var(--c-cyan);
+}

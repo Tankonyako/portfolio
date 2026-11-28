@@ -1,0 +1,12 @@
+.splash
+{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: center;
+    max-width: 720px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: var(--space-lg);
+}

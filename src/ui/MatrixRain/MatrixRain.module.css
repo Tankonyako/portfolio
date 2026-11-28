@@ -1,0 +1,40 @@
+.rain
+{
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    contain: strict;
+    pointer-events: none;
+}
+
+.column
+{
+    position: absolute;
+    top: -1200px;
+    left: var(--left);
+    font-size: 15px;
+    line-height: 1.25;
+    white-space: pre;
+    color: var(--c-green);
+    text-shadow: 0 0 6px var(--c-green);
+    opacity: 0.16;
+    will-change: transform;
+    animation: fall var(--duration) linear var(--delay) infinite;
+}
+
+@keyframes fall
+{
+    to
+    {
+        transform: translateY(3400px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce)
+{
+    .column
+    {
+        animation: none;
+    }
+}

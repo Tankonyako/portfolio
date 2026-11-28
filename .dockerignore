@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+.github
+.idea
+.env*
+*.tsbuildinfo
+src/tests
+deploy
+Dockerfile
+compose.yaml
+README.md

@@ -1,0 +1,37 @@
+.search
+{
+    display: flex;
+    flex: 1 1 0;
+    gap: 10px;
+    align-items: center;
+    min-width: 0;
+    min-height: 52px;
+    padding: 0 var(--space-md);
+    border: 1px solid var(--c-green);
+    background: var(--c-surface);
+    box-shadow: 0 0 30px rgb(140 255 158 / 8%);
+}
+
+.icon
+{
+    flex-shrink: 0;
+}
+
+.input
+{
+    flex-grow: 1;
+    min-width: 0;
+    min-height: 48px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: var(--c-white);
+    font: inherit;
+    font-size: 16px;
+    caret-color: var(--c-green);
+}
+
+.input::placeholder
+{
+    color: var(--c-placeholder);
+}

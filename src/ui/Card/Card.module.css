@@ -1,0 +1,39 @@
+.card
+{
+    min-width: 0;
+    border: 1px solid var(--c-line);
+}
+
+.card[data-variant='card']
+{
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    padding: 20px 14px 14px;
+    background: rgb(3 6 3 / 88%);
+}
+
+.card[data-variant='panel']
+{
+    flex: 1.5 1 440px;
+    border-color: var(--c-green);
+    background: var(--c-surface);
+    box-shadow: 0 0 60px rgb(140 255 158 / 12%);
+}
+
+.card[data-variant='empty']
+{
+    padding: 40px 20px;
+    border: 1px dashed rgb(140 255 158 / 50%);
+    text-align: center;
+    color: var(--c-soft);
+}
+
+.card[data-variant='row']
+{
+    display: flex;
+    gap: var(--space-md);
+    justify-content: space-between;
+    padding: 14px 18px;
+    font-size: 17px;
+}

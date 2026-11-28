@@ -1,0 +1,15 @@
+.beam
+{
+    position: absolute;
+    top: 0;
+    right: -10px;
+    left: -10px;
+    z-index: 5;
+    height: 3px;
+    background: #cfffd6;
+    box-shadow:
+        0 0 18px 5px rgb(140 255 158 / 75%),
+        0 -50px 70px rgb(140 255 158 / 18%);
+    opacity: 0;
+    pointer-events: none;
+}

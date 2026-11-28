@@ -1,0 +1,17 @@
+.form
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+    gap: var(--space-lg);
+    padding: clamp(20px, 3vw, 36px);
+}
+
+.row
+{
+    display: flex;
+    flex-wrap: wrap;
+    grid-column: 1 / -1;
+    gap: var(--space-md);
+    align-items: center;
+    justify-content: space-between;
+}

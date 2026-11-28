@@ -1,0 +1,28 @@
+.field
+{
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.field[data-wide]
+{
+    grid-column: 1 / -1;
+}
+
+.label::before
+{
+    content: '> ';
+}
+
+.label[data-required]::after
+{
+    content: '*';
+    color: var(--c-error);
+}
+
+.error
+{
+    font-size: 14px;
+    color: var(--c-error);
+}
